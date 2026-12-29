@@ -55,6 +55,8 @@ You successfully created the log analytics workspace for your Sentinel deploymen
 
 In this task, you will add Sentinel to the created log analytics workspace.
 
+> **Note:** This lab uses Microsoft Sentinel in the Azure portal. After March 31, 2027, Microsoft Sentinel is supported only in the Microsoft Defender portal (**`https://security.microsoft.com`**). See [Move Microsoft Sentinel to the Defender portal](https://learn.microsoft.com/azure/sentinel/move-to-defender).
+
 1. You should still be logged into the Azure portal **`https://portal.azure.com`**.
 
 1. In the search bar, in the blue banner at the top of the page, enter **Microsoft Sentinel**, then select it from the search results listed under services.

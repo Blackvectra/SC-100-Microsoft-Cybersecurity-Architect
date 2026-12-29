@@ -1,8 +1,14 @@
-# SC-100: Microsoft Cybersecurity Expert
+# SC-100: Microsoft Cybersecurity Architect
 
-This repository includes lab instructions for **SC-100: Microsoft Cybersecurity Expert**.  The labs assume access to a preconfigured M365 E5 tenant and a separate preconfigured Azure subscription provided by the ALH.  Depending on the ALH, you may see these labs organized into separate activities (topics), such as Identity, Security, and Governance, Risk, & Compliance. Lab instructions may be run on a user's own Microsoft 365 tenant and Azure subscription, but are not guaranteed, as some features may not be enabled with a user's personal subscription.
+This repository includes lab instructions for **SC-100: Microsoft Cybersecurity Architect**.  The labs assume access to a preconfigured M365 E5 tenant and a separate preconfigured Azure subscription provided by the ALH.  Depending on the ALH, you may see these labs organized into separate activities (topics), such as Identity, Security, and Governance, Risk, & Compliance. Lab instructions may be run on a user's own Microsoft 365 tenant and Azure subscription, but are not guaranteed, as some features may not be enabled with a user's personal subscription.
 
 The user interfaces (UI) for Microsoft 365 and Azure are continually being updated.  As these changes happen every effort is made to ensure lab steps are updated to reflect changes, but it is not uncommon to see variances in the UI described in the labs and the actual tenant.
+
+## Study for the exam
+
+- **[Learn map](LEARN-MAP.md):** every SC-100 page on Microsoft Learn by exam area, and the pages that match each lab
+- **[Practice assessment](https://aka.ms/SC100-PA):** the new version on AI Skills Navigator (sign-in needed)
+- **[Study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-100):** the skills measured. The English exam is updated on January 19, 2027.
 
 **Are you a MCT?** - Have a look at our [GitHub User Guide for MCTs](https://microsoftlearning.github.io/MCT-User-Guide/)
 

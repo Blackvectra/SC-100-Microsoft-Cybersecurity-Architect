@@ -52,7 +52,7 @@ In this task you will restrict the level of access a user can grant to applicati
 
 1. Select **Save**.
 
-1. Navigate to **Admin consent settings** and enable Admin consent requests by selecting **Yes**, to allow users to request admin consent to apps they are unable to content to.
+1. Navigate to **Admin consent settings** and enable Admin consent requests by selecting **Yes**, to allow users to request admin consent to apps they are unable to consent to.
 
 1. Select **+ Add users** to add **`Lidia Holloway`** and **`MOD Administrator`** as users that can review admin consent requests.
 
