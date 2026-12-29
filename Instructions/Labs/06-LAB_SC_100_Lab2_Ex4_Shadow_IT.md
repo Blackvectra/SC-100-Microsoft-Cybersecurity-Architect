@@ -39,7 +39,7 @@ In order to control the use of application on users company owned devices you mu
 
 1. At the bottom of the page, select **Save preferences**.
 
-You have successfully enabled Microsoft Defender for Cloud Apps for Endpoints. With this set-up all signals coming from Microsoft Defender for Endpoints are forwarded to Defender for Cloud Apps giving you the ability to block unsecure applications. All applications tagged as **Unsanctioned** will now be blocked.
+You have successfully enabled Microsoft Defender for Cloud Apps for Endpoints. With this set-up all signals coming from Microsoft Defender for Endpoints are forwarded to Defender for Cloud Apps giving you the ability to block insecure applications. All applications tagged as **Unsanctioned** will now be blocked.
 
 ### Task 2: Investigate the Shadow-IT of Contoso Ltd
 
@@ -53,11 +53,11 @@ In this task, you will analyze all the applications currently used in your compa
 
 1. The **Discovered apps** blade displays all applications currently utilized within your organization. Explore multiple applications and their associated risk scores by selecting each respective application.
 
-> [!NOTE] Defender for Cloud Apps assesses risks by evaluating regulatory certification, industry standards, and best practices. The score reflects the maturity of the app's suitability for enterprise use. It calculates a total score for each app by averaging weighted subscores across various risk categories that include considerations for reliability.
+> **Note:** Defender for Cloud Apps assesses risks by evaluating regulatory certification, industry standards, and best practices. The score reflects the maturity of the app's suitability for enterprise use. It calculates a total score for each app by averaging weighted subscores across various risk categories that include considerations for reliability.
 
 You have successfully reviewed several applications that are currently used at Contoso.
 
-### Task 3: Block unsecure applications
+### Task 3: Block insecure applications
 
 Once you have successfully gained an overview of the use of applications in your environment, your first remediation action is to block unsafe applications.
 
@@ -79,7 +79,7 @@ Once you have successfully gained an overview of the use of applications in your
 
 You have successfully blocked vulnerable applications from being used by users.
 
-### Task 4: Block unsecure applications automatically
+### Task 4: Block insecure applications automatically
 
 In order to automatically block unsafe applications in the future, you will create a custom app discovery policy. This policy will tag unsafe applications as **Unsanctioned**. As you have integrated Defender for Endpoint with Defender for Cloud Apps, these applications will be blocked automatically.
 

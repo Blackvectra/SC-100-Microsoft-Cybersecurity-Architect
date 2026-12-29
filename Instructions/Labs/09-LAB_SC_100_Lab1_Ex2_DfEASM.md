@@ -28,7 +28,7 @@ In this lab, you will:
 
 ### Task 1 - Setup Defender EASM
 
-In this Task, you´ll create a Defender EASM workspace.
+In this Task, you'll create a Defender EASM workspace.
 
 1. Log into the Client 1 VM (LON-Sc1) as the **lon-sc1\admin** account. The password should be provided by your lab hosting provider.
 
@@ -56,7 +56,7 @@ You successfully created the Defender EASM workspace.
 
 ### Task 2 - Create Discovery
 
-In this Task, you´ll create a Discovery on Contoso Ltd. external facing assets. After you have created an instance you need to populate it with actual data. Therefore you will now create a discovery.
+In this Task, you'll create a Discovery on Contoso Ltd. external facing assets. After you have created an instance you need to populate it with actual data. Therefore you will now create a discovery.
 
 1. You should still be logged into the Azure portal **`https://portal.azure.com`**.
 
@@ -70,11 +70,11 @@ In this Task, you´ll create a Discovery on Contoso Ltd. external facing assets.
 
 1. Select **Start attack surface discovery**.
 
-You successfully created the Discovery of Contoso´s External Attack Surface and populated the EASM instance with actionable data.
+You successfully created the Discovery of Contoso's External Attack Surface and populated the EASM instance with actionable data.
 
 ### Task 3 - Setup data connector and log analytics workspace
 
-In this Task, you´ll configure a data connection from Defender EASM to a log analytics workspace that will be used for Sentinel. Defender EASM asset or insights information can be used in Log Analytics to enrich existing workflows with other security data.
+In this Task, you'll configure a data connection from Defender EASM to a log analytics workspace that will be used for Sentinel. Defender EASM asset or insights information can be used in Log Analytics to enrich existing workflows with other security data.
 
 1. You should still be logged into the Azure portal **`https://portal.azure.com`**.
 
@@ -95,7 +95,7 @@ In this Task, you´ll configure a data connection from Defender EASM to a log an
 1. Add the data connection:
     1. In the top search bar, search for **`Log Analytics Workspaces`**.
     1. Select your **law-sentinel** workspace from the last exercise and make sure you are in the **Overview** section (if not, select it from the left navigation panel).
-       > **Note:** If the law-sentinel workspace is not listed, you'll need to create it again, as opening a new lab instance does not preserve previous work. Refer to the Security Operations Center exercise, part 2, task 1.
+       > **Note:** If the law-sentinel workspace is not listed, you'll need to create it again, as opening a new lab instance does not preserve previous work. Refer to the Security Operations Center lab, Task 1.
     1. Leave the page as it is and open another tab and log into the Azure portal **`https://portal.azure.com`**.
     1. On the search bar on the top, search for **`Microsoft Defender EASM`** and open it.
     1. Select your **EASM** workspace.
@@ -103,8 +103,7 @@ In this Task, you´ll configure a data connection from Defender EASM to a log an
     1. Under Log Analytics, select **Add connection**.
     1. Name it **law-sentinel**.
     1. Switch to the previous tab with the log analytics workspace that should be open.
-    1. Expand **Log Analytics agent instructions**.
-    1. Copy the **Workspace ID** into the corresponding field of the Add data connection window.
+    1. On the **Overview** page, copy the **Workspace ID** into the corresponding field of the Add data connection window.
     1. In Content select **All**.
     1. In Frequency select **Daily**.
     1. Select **Add**.
@@ -116,7 +115,7 @@ You successfully setup the connection between Defender EASM and a log analytics 
 
 ### Task 4 - Review Dashboards and label assets
 
-In this Task, you´ll review the Defender EASM Security posture and get information about findings.
+In this Task, you'll review the Defender EASM Security posture and get information about findings.
 
 1. You should still be logged into the Azure portal **`https://portal.azure.com`**.
 
@@ -152,7 +151,7 @@ You successfully reviewed the Security posture and labeled an asset for further 
 
 ### Task 5 - Manage Assets
 
-In this task, you´ll manage and categorize the discovered assets.
+In this task, you'll manage and categorize the discovered assets.
 
 1. You should still be logged into the Azure portal **`https://portal.azure.com`**.
 
@@ -172,7 +171,7 @@ In this task, you´ll manage and categorize the discovered assets.
 
 1. Select the **Web components** tab.
 
-1. You identify that this asset is hosted on Amazon, there are also open CVE´s on some of the components, but these are not active as you can see in the **Recent** and **Last seen** column. These originate from earlier discovery runs.
+1. You identify that this asset is hosted on Amazon, there are also open CVEs on some of the components, but these are not active as you can see in the **Recent** and **Last seen** column. These originate from earlier discovery runs.
 Since this asset is hosted by a third party but still belongs to your attack surface, you categorize it based on their role in your organization.
 
 1. Select **Modify Asset**.
@@ -197,4 +196,4 @@ Since this asset is hosted by a third party but still belongs to your attack sur
 
 Only if the State is set to **Approved Inventory**, assets are represented in dashboard charts and are scanned daily. For that reason its important to review newly discovered assets and changed their state accordingly.
 
-As part of this exercise you set up Defender EASM, created the discovery of Contoso´s external facing environment, you got deeper insight of assets and their configuration and you have managed assets so that the dashboards only include data for which Contoso is directly responsible.
+As part of this exercise you set up Defender EASM, created the discovery of Contoso's external facing environment, you got deeper insight of assets and their configuration and you have managed assets so that the dashboards only include data for which Contoso is directly responsible.

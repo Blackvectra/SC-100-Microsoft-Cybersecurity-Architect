@@ -31,11 +31,11 @@ In this lab, you will:
 
 ### Task 1: Create a Log Analytics Workspace
 
-In this task, you´ll create a log analytics workspace which is required to house the data that is send from different resources.
+In this task, you'll create a log analytics workspace which is required to house the data that is sent from different resources.
 
 1. Log into the Client 1 VM (LON-SC1) as the **lon-sc1\admin** account. The password should be provided by your lab hosting provider.
 
-1. Open **Microsoft Edge**, select the address bar, navigate to **`https://portal.azure.com`** and log into the Azure Portal as user **User1-*******@LODSUATMCA.onmicrosoft.com** (where ****** is your unique tenant ID provided by your lab hosting provider). User´s password should be provided by your lab hosting provider.
+1. Open **Microsoft Edge**, select the address bar, navigate to **`https://portal.azure.com`** and log into the Azure Portal as user **User1-*******@LODSUATMCA.onmicrosoft.com** (where ****** is your unique tenant ID provided by your lab hosting provider). User's password should be provided by your lab hosting provider.
 
 1. On the Stay signed in? dialog box, select the Don’t show this again checkbox and then select **No**.
 
@@ -115,7 +115,7 @@ You have successfully enabled Azure Arc on the test server and data should start
 
 ### Task 4: Add Server to Defender for Cloud and gather Logs.
 
-You´ll deploy a Data collection rule to get event logs from the on premise server. The rule will automatically deploy the monitoring agent on the server and forward logs to the previously created log analytics workspace.
+You'll deploy a Data collection rule to get event logs from the on premise server. The rule will automatically deploy the monitoring agent on the server and forward logs to the previously created log analytics workspace.
 
 1. You should still be logged into the Azure portal **`https://portal.azure.com`**.
 

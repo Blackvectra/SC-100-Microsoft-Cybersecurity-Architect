@@ -48,17 +48,29 @@ In this task, you will familiarize yourself with your company's existing retenti
 
 1. In the window that opens, select Yes. A window opens stating, Account added to this device. Select **Done**. 
 
-1. Enter the following cmdlet to view existing retention policies and settings:
+1. Enter the following cmdlet to view the existing retention policies:
 
     ```powershell
-     Get-ComplianceTag | Format-Table -Auto Name,Priority,RetentionAction,RetentionDuration,Workload
+    Get-RetentionCompliancePolicy
     ```
 
-1. Take some time to assess the resulting table.
+1. Enter the following cmdlet to view the retention period and action of each policy. These settings are stored in the retention rules:
+
+    ```powershell
+    Get-RetentionComplianceRule | Format-List Name,Policy,RetentionDuration,RetentionComplianceAction
+    ```
+
+1. Enter the following cmdlet to view the existing retention labels and their settings:
+
+    ```powershell
+    Get-ComplianceTag | Format-Table -Auto Name,Priority,RetentionAction,RetentionDuration,Workload
+    ```
+
+1. Take some time to assess the results.
 
     > **Note:** You can also access the Microsoft Purview portal to view retention policies but you have to look into each policy one by one instead of getting an overview over all your policies at a glance.
 
-You successfully viewed the existing labels and settings to decide whether they meet the legal requirements.
+You successfully viewed the existing policies, labels and settings to decide whether they meet the legal requirements.
 
 ### Task 2: Create a retention policy
 
@@ -103,7 +115,9 @@ Your plan involves implementing a new company-wide retention policy with a five-
 
 1. On the **Review and finish** page select **Submit**, then select **Done**.
 
-You have successfully created a retention policy. You can now delete all remaining retention policies as they do not meet the company's requirements.
+You have successfully created a retention policy. In this lab scenario, the remaining retention policies no longer meet the company's requirements and can be removed.
+
+> **Warning:** Don't delete retention policies in a production tenant without a review. Removing a policy can end the protection of content that must be kept. First check what each policy covers, whether any legal or regulatory requirement depends on it, and get approval from the legal or records team.
 
 ### Task 3: Create a retention label
 
@@ -136,7 +150,7 @@ To adhere to German regulations you will now create a retention label with a ret
 
 1. On the **Your retention label is created** page select **Auto-apply this label to a specific type of content** and select **Done**.
 
-1. On the **Let´s get started** page enter the following information:
+1. On the **Let's get started** page enter the following information:
     - Name: **`Automatically retain all German financial data for 11 years`**
     - Descriptions: **`This policy auto-applies the label German financial data.`**
 

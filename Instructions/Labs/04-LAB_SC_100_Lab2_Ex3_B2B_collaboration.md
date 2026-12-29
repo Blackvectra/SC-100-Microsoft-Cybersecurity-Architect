@@ -121,7 +121,7 @@ If you have configured the access settings correctly, you should see a message t
 In this Task you will define who is in scope for the first synchronization.
 
 1. You should still be logged into the **Microsoft Entra admin center** **`https://entra.microsoft.com`** in the Provisioning settings of your just created configuration. If not follow these 3 steps to get back there:
-   1. On the left navigation pane, navigate to **Identity** > **External Identities** > **Cross-tenant synchronization** > **Configurations**.
+   1. On the left navigation pane, expand **Entra ID** then navigate to **External Identities** > **Cross-tenant synchronization** > **Configurations**.
    1. Select **Contoso cross-tenant synchronization**
    1. Navigate to **Provisioning**.
 

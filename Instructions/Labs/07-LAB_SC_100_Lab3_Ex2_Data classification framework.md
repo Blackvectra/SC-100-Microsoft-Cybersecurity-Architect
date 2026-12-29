@@ -124,7 +124,7 @@ You will use the sensitive information type you created in this exercise to auto
 
 1. On the **Label policies** blade, select **Auto-apply a label**.
 
-1. On the **Let´s get started** page, enter the following information:
+1. On the **Let's get started** page, enter the following information:
     - Name: **`Label documents related to construction projects`**
     - Description: **`This policy automatically enforces the "Construction Project Documentation Retention" policy on any document pertaining to construction projects.`**
 
