@@ -101,8 +101,7 @@ You have now created and enabled your CA policy to restrict access outside trust
 
 Since you have created a Conditional Access policy limiting access to all cloud applications of your company you must make sure that access is still possible.
 
->[!ALERT] This task is significantly abbreviated for illustrative purposes!
-In a real world scenario you would do a longer testing period with a larger, more representative group to make sure that no unforeseeable incidents distort the result.
+> **Note:** This task is significantly abbreviated for illustrative purposes. In a real world scenario you would do a longer testing period with a larger, more representative group to make sure that no unforeseeable incidents distort the result.
 
 1. Open a new **InPrivate** window in your **Microsoft Edge** browser by selecting its task bar icon with your right mouse button and then select **New InPrivate window**.
 
@@ -116,7 +115,7 @@ In a real world scenario you would do a longer testing period with a larger, mor
 
 1. On the left navigation pane, expand **Entra ID** then navigate to **Conditional Access** > **Sign-in logs** (listed under Monitoring).
 
-1. Select the latest log entry of **Allan Deyoung** (it could take a couple of minutes for the Allan Deyoug entries to appear).
+1. Select the latest log entry of **Allan Deyoung** (it could take a couple of minutes for the Allan Deyoung entries to appear).
 
 1. You are currently in the Basic info tab.  From the top of the page, select the **Conditional Access** tab, select **Block access outside Trusted Network**.
     1. Select the **User** assignment and you should see, that it **Matched** by **Direct assignment**.
@@ -133,8 +132,7 @@ You have now successfully tested and ensured access to all cloud applications fr
 
 After the successful test in the previous task, you can now enable the policy for the entire company. To do this you will edit the user scope of the existing policy.
 
->[!ALERT] The actions implemented in this task can lead to Account lockout!
-Make sure, that you have at least one emergency admin account that is excluded from this policy in a productive, real world scenario. 
+> **Warning:** The actions in this task can lock you out of the tenant. Make sure that you have at least one emergency admin account that is excluded from this policy in a productive, real world scenario. 
 
 1. You should still be logged into the **Microsoft Entra admin center** **`https://entra.microsoft.com`**.
 
@@ -158,8 +156,7 @@ You have successfully restricted access from outside the trusted network.
 
 In this Task you create a CA policy to enforce the authentication strength you created in the previous exercise when signing into Salesforce. 
 
->[!IMPORTANT] Important:
-This task will skip the testing phase. In a real world scenario you would test with a limited user scope first as seen in the previous tasks and perform a full rollout after a successful testing phase.
+> **Important:** This task will skip the testing phase. In a real world scenario you would test with a limited user scope first as seen in the previous tasks and perform a full rollout after a successful testing phase.
 
 1. You should still be logged into the **Microsoft Entra admin center** **`https://entra.microsoft.com`**.
 

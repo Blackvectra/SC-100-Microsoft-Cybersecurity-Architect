@@ -17,6 +17,7 @@ In this lab, you will:
 - Create a Log Analytics workspace
 - Deploy Microsoft Sentinel to the workspace
 - Configure role-based access control for SOC roles
+- Review the steps to limit the network team to specific logs
 - Review the steps to create a custom dashboard for incidents and alerts
 
 **Estimated time: 35-45 minutes**
@@ -29,7 +30,7 @@ In this task, you'll create a log analytics workspace which is required to house
 
 1. Log into the Client 1 VM (LON-SC1) as the **lon-sc1\admin** account. The password should be provided by your lab hosting provider.
 
-1. Open **Microsoft Edge**, select the address bar, navigate to **`https://portal.azure.com`** and log into the Azure portal as user **User1-*******@LODSUATMCA.onmicrosoft.com** (where ****** is your unique tenant ID provided by your lab hosting provider). User´s password should be provided by your lab hosting provider.
+1. Open **Microsoft Edge**, select the address bar, navigate to **`https://portal.azure.com`** and log into the Azure portal as user **User1-*******@LODSUATMCA.onmicrosoft.com** (where ****** is your unique tenant ID provided by your lab hosting provider). User's password should be provided by your lab hosting provider.
 
 1. On the Stay signed in? dialog box, select the Don’t show this again checkbox and then select **No**.
 
@@ -73,7 +74,7 @@ You have successfully deployed Sentinel to the log analytics workspace.
 
 ### Task 3 - Setup RBAC
 
-You have to secure the access based on least privilege, you´ll create role assignments for the specific role requirements. In your upcoming productive deployment, there´ll be two different roles in the Security Operation Center.
+You have to secure the access based on least privilege, you'll create role assignments for the specific role requirements. In your upcoming productive deployment, there'll be two different roles in the Security Operations Center.
 
 
 #### Permission requirements
@@ -121,9 +122,37 @@ You have to secure the access based on least privilege, you´ll create role assi
 
 1. Select **Role assignments tab**, Confirm that the role assignments are set.
 
-You successfully created role based access model for the role requirements for Contoso´s security operations team.
+You successfully created a role-based access model for the role requirements for Contoso's security operations team.
 
-### Task 4 - Review steps to create a dashboard
+### Task 4 - Review steps to limit the network team to specific logs
+
+The network team needs to read only the firewall logs in the **CommonSecurityLog** table. The Microsoft Sentinel roles from the previous task give access to the whole workspace, so they don't fit. In this task, you review how to grant access to a single table with granular RBAC in Log Analytics.
+
+ > **Note:** These steps are included for information purposes only, as the lab has no firewall data or network team group.
+
+1. In the resource group **rg_eastus_soc**, select **Access control (IAM)**, then add a custom role with these permissions:
+     - **Actions:** `Microsoft.OperationalInsights/workspaces/read` and `Microsoft.OperationalInsights/workspaces/query/read`
+     - **Data actions:** `Microsoft.OperationalInsights/workspaces/tables/data/read`
+
+1. Open the **law-sentinel** workspace, select **Access control (IAM)**, then select **Add role assignment**.
+
+1. Select the custom role, then select the network team's group as the member.
+
+1. Select **Conditions** > **Add condition** > **Add action**, then select **Read workspace data**.
+
+1. In the **Build expression** section, select **Add expression** and enter the following information:
+     - **Attribute source:** Resource
+     - **Attribute:** Table Name
+     - **Operator:** StringEquals
+     - **Value:** CommonSecurityLog
+
+1. Save the condition and complete the role assignment. It can take up to 15 minutes to take effect.
+
+ > **Important:** Role assignments are additive. If the network team also has a broader role on the workspace, the resource group or the subscription, such as Log Analytics Reader, the condition doesn't limit their access.
+
+You reviewed how to give a team access to only the logs it needs. For more information, see [Granular RBAC use cases](https://learn.microsoft.com/azure/azure-monitor/logs/granular-rbac-use-case).
+
+### Task 5 - Review steps to create a dashboard
 
 In this task, you review the steps involved in creating a dashboard with custom views and current incidents and their alerts.
 
@@ -227,7 +256,7 @@ In this task, you review the steps involved in creating a dashboard with custom 
     ```
 
 1. Choose **TimeRange** in the Time Range drop down menu.
-You´ll setup dynamic content to get all alerts for the selected incident. Alerts will be exported and available outside this query.
+You'll setup dynamic content to get all alerts for the selected incident. Alerts will be exported and available outside this query.
 
 1. Select the **Advanced Settings** tab at the top of the **Editing query** window.
 
@@ -249,7 +278,7 @@ You´ll setup dynamic content to get all alerts for the selected incident. Alert
     1. Under Link Settings set **View to open** to **Url**.
     1. Select **Save and Close**.
 
-1. Next, You´ll create the alerts view based on which incident is selected.
+1. Next, you'll create the alerts view based on which incident is selected.
 
 1. Select **+ Add** on the bottom of the **Editing query item** window. Select **Add query**.
 
