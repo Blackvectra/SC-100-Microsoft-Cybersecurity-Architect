@@ -1,7 +1,7 @@
 ---
 lab:
   title: Retention policies
-  description: In this lab, you create a company-wide retention policy with a 5-year minimum retention period. You also create a retention label with a retention period of 10 years and auto-apply it to all documents that contain German financial data.
+  description: In this lab, you create a company-wide retention policy with a 5-year minimum retention period. You also create a retention label with a retention period of 11 years and auto-apply it to all documents that contain German financial data.
   duration: 40 minutes
   level: 300
   islab: true
@@ -56,7 +56,7 @@ In this task, you will familiarize yourself with your company's existing retenti
 
 1. Take some time to assess the resulting table.
 
-    > **Note:** You can also access the Microsoft Purview Compliance portal to view retention policies but you have to look into each policy one by one instead of getting an overview over all your policies at a glance.
+    > **Note:** You can also access the Microsoft Purview portal to view retention policies but you have to look into each policy one by one instead of getting an overview over all your policies at a glance.
 
 You successfully viewed the existing labels and settings to decide whether they meet the legal requirements.
 
@@ -107,7 +107,7 @@ You have successfully created a retention policy. You can now delete all remaini
 
 ### Task 3: Create a retention label
 
-To adhere to German regulations you will now create a retention label with a retention period of 10 years and auto-apply it to all documents that contain German financial data.
+To adhere to German regulations you will now create a retention label with a retention period of 11 years and auto-apply it to all documents that contain German financial data.
 
 1. You should still be logged into the **Data Lifecycle Management** solution in the Microsoft Purview portal.  If not, navigate to **`https://purview.microsoft.com/`** > **Solutions** > **Data Lifecycle Management**.
 
@@ -117,15 +117,15 @@ To adhere to German regulations you will now create a retention label with a ret
 
 1. On the **Name your retention label** page enter the following information:
     - Name: **`German financial data`**
-    - Description for users: **`This label retains all German financial data for 10 years.`**
-    - Description for admins: **`The label retains all financial data for 10 years and it is automatically applied.`**
+    - Description for users: **`This label retains all German financial data for 11 years.`**
+    - Description for admins: **`The label retains all financial data for 11 years and it is automatically applied.`**
 
 1. Select **Next**.
 
 1. On the **Define label settings** page select **Enforce actions after a specific period** and select **Next**.
 
 1. On the **Define the period** page enter the following information:
-    - How long is the period?: **10 years**
+    - How long is the period?: **11 years**
     - When should the period begin?: **When items were created**
 
 1. Select **Next**.
@@ -137,7 +137,7 @@ To adhere to German regulations you will now create a retention label with a ret
 1. On the **Your retention label is created** page select **Auto-apply this label to a specific type of content** and select **Done**.
 
 1. On the **Let´s get started** page enter the following information:
-    - Name: **`Automatically retain all German financial data for 10 years`**
+    - Name: **`Automatically retain all German financial data for 11 years`**
     - Descriptions: **`This policy auto-applies the label German financial data.`**
 
 1. Select **Next**.

@@ -6,22 +6,12 @@ layout: home
 
 # Content Directory
 
-Hyperlinks to each case study is listed below.
+Hyperlinks to each lab exercise are listed below. To prepare for the exam, use the [Learn map]({{ site.github.url }}/LEARN-MAP.html) and the [practice assessment](https://aka.ms/SC100-PA).
 
+## Labs
 
-## Case studies reorganized for May 2023 content refresh
-
-{% assign casestudy= site.pages | where_exp:"page", "page.url contains '/Instructions/CaseStudyv2/'" %}
-| Module | CaseStudy |
-| --- | --- | 
-{% for activity in casestudy  %}| {{ activity.casestudy.module }} | [{{ activity.casestudy.title }}]({{ site.github.url }}{{ activity.url }}) |
-{% endfor %}
-
-
-## Old case study organization
-
-{% assign casestudy= site.pages | where_exp:"page", "page.url contains '/Instructions/CaseStudy/'" %}
-| Module | CaseStudy |
-| --- | --- | 
-{% for activity in casestudy  %}| {{ activity.casestudy.module }} | [{{ activity.casestudy.title }}]({{ site.github.url }}{{ activity.url }}) |
+{% assign labs = site.pages | where_exp:"page", "page.url contains '/Instructions/Labs'" %}
+| Lab | Duration |
+| --- | --- |
+{% for activity in labs %}| [{{ activity.lab.title }}]({{ site.github.url }}{{ activity.url }}) | {{ activity.lab.duration }} |
 {% endfor %}

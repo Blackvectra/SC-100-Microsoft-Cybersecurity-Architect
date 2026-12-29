@@ -102,4 +102,4 @@ In order to automatically block unsafe applications in the future, you will crea
 
 1. Select **Create**.
 
-You have successfully created a policy to tag applications with a risk score of 5 or lower as unsanctioned.
+You have successfully created a policy to tag applications with a risk score of 4 or lower as unsanctioned.

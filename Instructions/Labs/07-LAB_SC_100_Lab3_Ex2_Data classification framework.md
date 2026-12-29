@@ -37,7 +37,7 @@ In this lab, you will:
 
 You will create a custom sensitive information type to detect documents that contain project IDs.
 
-1. You should still be signed in to the Microsoft Sign-in to the Microsoft Purview portal. If not, access **`https://purview.microsoft.com/`** and sign in as Allan Deyoung using his administrator account **MOD Administrator**.
+1. You should still be signed in to the Microsoft Purview portal. If not, access **`https://purview.microsoft.com/`** and sign in as Allan Deyoung using his administrator account **MOD Administrator**.
     1. If you're asked to setup multifactor authentication, follow the instructions.
     1. You're taken to the new Microsoft Purview portal landing page. Select **Get started**.
 
@@ -137,7 +137,7 @@ You will use the sensitive information type you created in this exercise to auto
 1. On the **Define content that contains sensitive info**, specify the following settings:
     - Group name: **`Project ID lookup`**
     - Under Sensitive info types, select **Add** and select **Sensitive info types**.  
-    - In the Sensitive info types page, in the search field, enter the name of the label you created **`Project Identification number`** and press return.  Select **Project Identification number** then select **Add**.
+    - In the Sensitive info types page, in the search field, enter the name of the sensitive info type you created **`Project Identification number`** and press return.  Select **Project Identification number** then select **Add**.
     - Leave the Confidence level to **High confidence**.
     - Leave the instance count as **1 to Any**.
     - Select **Next**
